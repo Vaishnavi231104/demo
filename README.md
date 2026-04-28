@@ -2,7 +2,7 @@
 
 ⭐️ Congratulations Vaishnavi231104! ⭐️
 
-You completed this exercise! Nice work!! 🥳
+You completed this exercise! Nice work!!! 🥳
 
 If you would like to practice again, you can retrace your steps below. Just press the **Start Exercise** button again.
 
